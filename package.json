@@ -14,7 +14,7 @@
 		"format": "prettier --write src/"
 	},
 	"dependencies": {
-		"vue": "^3.5.45"
+		"vue": "^3.5.46"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",
@@ -22,7 +22,7 @@
 		"@rushstack/eslint-patch": "^1.16.1",
 		"@tailwindcss/postcss": "^4.3.5",
 		"@tsconfig/node18": "^18.2.8",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"@vitejs/plugin-vue": "^6.0.11",
 		"@vue/eslint-config-prettier": "^10.2.0",
 		"@vue/eslint-config-typescript": "^14.9.0",
@@ -30,12 +30,12 @@
 		"eslint": "^10.15.0",
 		"eslint-plugin-vue": "^10.12.1",
 		"globals": "^17.14.0",
-		"npm-run-all2": "^9.0.4",
+		"npm-run-all2": "^9.1.0",
 		"postcss": "^8.5.33",
 		"prettier": "^3.10.1",
 		"tailwindcss": "^4.1.18",
 		"typescript": "~7.0.2",
-		"vite": "^8.3.8",
+		"vite": "^8.4.0",
 		"vue-tsc": "^3.3.14"
 	}
 }
